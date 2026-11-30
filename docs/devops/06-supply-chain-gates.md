@@ -82,7 +82,11 @@ Checkov, Trivy config scanning, and KICS look for open networks, missing encrypt
 
 ## Two pipelines, then production
 
-A financial company on Kubernetes might use GitHub for code, GitHub Actions or Jenkins for CI, Docker for packaging, Terraform for infrastructure, and Argo CD for deployment. Application delivery and infrastructure delivery are separate pipelines.
+Application delivery and infrastructure delivery are separate pipelines. Both are scanned, both stop at a gate, and only a signed image that passed QA is promoted.
+
+![Application and infrastructure security pipelines](../images/devops_app_infra_pipelines.jpg)
+
+A financial company on Kubernetes might use GitHub for code, GitHub Actions or Jenkins for CI, Docker for packaging, Terraform for infrastructure, and Argo CD for deployment. The left side of the diagram is the application pipeline. The right side is the infrastructure pipeline. QA, the promotion gate, production controls, and runtime monitoring sit underneath both.
 
 **Application.** Commit, then secret scan, SAST, dependency scan, compile, and tests. Build the image, scan it, generate the SBOM, sign it, push it. Update the deploy config. Argo CD deploys to QA. DAST and integration tests run. After the gates and approvals, the same image is promoted.
 

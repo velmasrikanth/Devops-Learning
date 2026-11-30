@@ -2,7 +2,9 @@
 
 This is the Module 1 picture turned into a delivery path. The sample project is a Node.js and React app with MySQL. QA runs on Amazon EKS. Production receives the same image after a gate. It does not get a fresh build.
 
-![QA first, then promote the same image](../images/devops_pipeline.svg)
+![Secure end-to-end pipeline: QA first, then promote to production](../images/devops_qa_promote_pipeline.jpg)
+
+The sections below follow that diagram from top to bottom: plan and code, the QA pipeline, the QA environment, the promotion gate, production, and operations.
 
 Parts 0 through C are Shift Left. Parts E and F are Shift Right. Inside the QA pipeline, jobs in one group can run in parallel. An arrow means the next job waits.
 
