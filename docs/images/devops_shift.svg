@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="320" viewBox="0 0 1100 320" role="img" aria-label="Shift Left finds issues before release. Shift Right watches running systems.">
+  <rect width="1100" height="320" rx="16" fill="#f4f7fb"/>
+  <text x="32" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Shift Left and Shift Right</text>
+  <text x="32" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Security is continuous. Early checks and runtime checks solve different problems.</text>
+  <rect x="32" y="88" width="510" height="196" rx="12" fill="#ecfeff" stroke="#0f766e" stroke-width="2"/>
+  <text x="52" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#115e59">Shift Left — before release</text>
+  <text x="52" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#134e4a">Threat model and security requirements</text>
+  <text x="52" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#134e4a">Secret scan on commit and in CI</text>
+  <text x="52" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#134e4a">SAST, SCA, IaC scan, image scan</text>
+  <text x="52" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#134e4a">SBOM, sign the image, quality gate</text>
+  <text x="52" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#0f766e">Cheapest fix: a leaked password never reaches Git.</text>
+  <rect x="558" y="88" width="510" height="196" rx="12" fill="#fff7ed" stroke="#c2410c" stroke-width="2"/>
+  <text x="578" y="118" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" fill="#9a3412">Shift Right — after release</text>
+  <text x="578" y="148" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#7c2d12">DAST against QA, never against customers</text>
+  <text x="578" y="172" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#7c2d12">Admission policies on the cluster</text>
+  <text x="578" y="196" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#7c2d12">Runtime detection, new CVEs, drift</text>
+  <text x="578" y="220" font-family="Segoe UI, Arial, sans-serif" font-size="14" fill="#7c2d12">Incidents feed the next threat model</text>
+  <text x="578" y="256" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#c2410c">A library can become vulnerable the day after deploy.</text>
+</svg>

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="420" viewBox="0 0 1100 420" role="img" aria-label="Secure pipeline: plan, QA pipeline, QA environment, promotion gate, production, operate">
+  <rect width="1100" height="420" rx="16" fill="#f4f7fb"/>
+  <text x="32" y="36" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Secure pipeline — test first, then promote the same image</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="13">
+    <rect x="32" y="58" width="1036" height="44" rx="8" fill="#e0e7ff"/>
+    <text x="48" y="85" font-weight="700" fill="#312e81">0  Plan and code</text>
+    <text x="220" y="85" fill="#312e81">Threat model · security requirements · pre-commit secrets · protected branches</text>
+    <rect x="32" y="114" width="1036" height="72" rx="8" fill="#ccfbf1"/>
+    <text x="48" y="140" font-weight="700" fill="#115e59">A  QA pipeline on push to qa</text>
+    <text x="48" y="164" fill="#134e4a">Secrets → IaC and dependency scans → lint and tests → SAST → security gate</text>
+    <text x="48" y="184" fill="#134e4a">Build image → scan → SBOM → sign → push by digest → update QA manifest → deploy</text>
+    <rect x="32" y="198" width="500" height="64" rx="8" fill="#dbeafe"/>
+    <text x="48" y="224" font-weight="700" fill="#1e3a8a">B  QA environment</text>
+    <text x="48" y="246" fill="#1e3a8a">EKS qa namespace · signed images only · DAST · tester sign-off</text>
+    <rect x="548" y="198" width="520" height="64" rx="8" fill="#fef3c7"/>
+    <text x="564" y="224" font-weight="700" fill="#92400e">C  Promotion gate</text>
+    <text x="564" y="246" fill="#78350f">Reviewed PR to main. Same digest. No rebuild.</text>
+    <rect x="32" y="274" width="1036" height="52" rx="8" fill="#dcfce7"/>
+    <text x="48" y="305" font-weight="700" fill="#166534">D–E  Production</text>
+    <text x="230" y="305" fill="#14532d">Verify signature · retag · deploy with a separate role · admission policies · runtime alerts</text>
+    <rect x="32" y="338" width="1036" height="52" rx="8" fill="#fae8ff"/>
+    <text x="48" y="369" font-weight="700" fill="#6b21a8">F  Operate</text>
+    <text x="180" y="369" fill="#581c87">Metrics, traces, new CVEs, drift, incident response — feedback returns to planning</text>
+  </g>
+</svg>

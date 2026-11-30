@@ -109,6 +109,15 @@ plugins:
 nav:
   - Home: 
     - Home: index.md
+  - DevOps & DevSecOps:
+    - 01. Introduction: devops/01-introduction.md
+    - 02. Core Practices: devops/02-core-practices.md
+    - 03. Lifecycle and CI/CD: devops/03-lifecycle-cicd.md
+    - 04. DevSecOps Fundamentals: devops/04-devsecops-fundamentals.md
+    - 05. Secure Pipeline: devops/05-secure-pipeline.md
+    - 06. Supply Chain and Gates: devops/06-supply-chain-gates.md
+    - 07. Deployment Strategies: devops/07-deployment-strategies.md
+    - 08. AI in DevOps: devops/08-ai-in-devops.md
   - Linux & Shell Scripting:
     - 01. Linux Basics: linux/01-linux-basics.md
     - 02. Files and Permissions: linux/02-files-permissions.md

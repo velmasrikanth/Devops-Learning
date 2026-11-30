@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="280" viewBox="0 0 1100 280" role="img" aria-label="Software delivery evolved from Waterfall to Agile, then DevOps, then DevSecOps">
+  <rect width="1100" height="280" rx="16" fill="#f4f7fb"/>
+  <text x="32" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">How software delivery evolved</text>
+  <text x="32" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">These practices stack. Agile did not replace planning, and DevSecOps did not replace DevOps.</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="32" y="96" width="230" height="140" rx="12" fill="#e0e7ff"/>
+    <text x="52" y="128" font-size="15" font-weight="700" fill="#312e81">1. Waterfall</text>
+    <text x="52" y="156" font-size="13" fill="#1e1b4b">Big phases, late feedback.</text>
+    <text x="52" y="178" font-size="13" fill="#1e1b4b">A banking app ships only</text>
+    <text x="52" y="198" font-size="13" fill="#1e1b4b">after months of work.</text>
+    <text x="278" y="172" font-size="22" fill="#64748b">→</text>
+    <rect x="300" y="96" width="230" height="140" rx="12" fill="#dbeafe"/>
+    <text x="320" y="128" font-size="15" font-weight="700" fill="#1e3a8a">2. Agile</text>
+    <text x="320" y="156" font-size="13" fill="#1e3a8a">Small increments: login,</text>
+    <text x="320" y="178" font-size="13" fill="#1e3a8a">balance, transfer, history.</text>
+    <text x="320" y="200" font-size="13" fill="#1e3a8a">Deploy can still be slow.</text>
+    <text x="546" y="172" font-size="22" fill="#64748b">→</text>
+    <rect x="568" y="96" width="230" height="140" rx="12" fill="#ccfbf1"/>
+    <text x="588" y="128" font-size="15" font-weight="700" fill="#115e59">3. DevOps</text>
+    <text x="588" y="156" font-size="13" fill="#134e4a">Dev and Ops share</text>
+    <text x="588" y="178" font-size="13" fill="#134e4a">delivery. Build, test, and</text>
+    <text x="588" y="200" font-size="13" fill="#134e4a">deploy are automated.</text>
+    <text x="814" y="172" font-size="22" fill="#64748b">→</text>
+    <rect x="836" y="96" width="232" height="140" rx="12" fill="#fef3c7"/>
+    <text x="856" y="128" font-size="15" font-weight="700" fill="#92400e">4. DevSecOps</text>
+    <text x="856" y="156" font-size="13" fill="#78350f">Security is in every stage,</text>
+    <text x="856" y="178" font-size="13" fill="#78350f">not a check the week</text>
+    <text x="856" y="200" font-size="13" fill="#78350f">before production.</text>
+  </g>
+</svg>

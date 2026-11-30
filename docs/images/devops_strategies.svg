@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="300" viewBox="0 0 1100 300" role="img" aria-label="Deployment strategies from simplest to smallest blast radius">
+  <rect width="1100" height="300" rx="16" fill="#f4f7fb"/>
+  <text x="32" y="38" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Deployment strategies</text>
+  <text x="32" y="62" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Moving right reduces how many users a bad release hits. It costs more control and infrastructure.</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="32" y="88" width="190" height="150" rx="12" fill="#fee2e2"/>
+    <text x="48" y="118" font-size="15" font-weight="700" fill="#991b1b">Recreate</text>
+    <text x="48" y="146" font-size="13" fill="#7f1d1d">Stop all, start all.</text>
+    <text x="48" y="168" font-size="13" fill="#7f1d1d">Downtime.</text>
+    <text x="48" y="190" font-size="13" fill="#7f1d1d">All users if v2 fails.</text>
+    <text x="48" y="218" font-size="12" fill="#991b1b">Internal tools, windows</text>
+    <rect x="238" y="88" width="190" height="150" rx="12" fill="#ffedd5"/>
+    <text x="254" y="118" font-size="15" font-weight="700" fill="#9a3412">Rolling</text>
+    <text x="254" y="146" font-size="13" fill="#7c2d12">A few servers at a time.</text>
+    <text x="254" y="168" font-size="13" fill="#7c2d12">No extra fleet.</text>
+    <text x="254" y="190" font-size="13" fill="#7c2d12">v1 and v2 together.</text>
+    <text x="254" y="218" font-size="12" fill="#9a3412">Everyday releases</text>
+    <rect x="444" y="88" width="190" height="150" rx="12" fill="#fef9c3"/>
+    <text x="460" y="118" font-size="15" font-weight="700" fill="#854d0e">Blue-green</text>
+    <text x="460" y="146" font-size="13" fill="#713f12">Two full environments.</text>
+    <text x="460" y="168" font-size="13" fill="#713f12">Switch the router.</text>
+    <text x="460" y="190" font-size="13" fill="#713f12">Rollback in seconds.</text>
+    <text x="460" y="218" font-size="12" fill="#854d0e">Payments, login</text>
+    <rect x="650" y="88" width="190" height="150" rx="12" fill="#dcfce7"/>
+    <text x="666" y="118" font-size="15" font-weight="700" fill="#166534">Canary</text>
+    <text x="666" y="146" font-size="13" fill="#14532d">5%, then 25%, then 50%.</text>
+    <text x="666" y="168" font-size="13" fill="#14532d">Watch errors and speed.</text>
+    <text x="666" y="190" font-size="13" fill="#14532d">Abort hits few users.</text>
+    <text x="666" y="218" font-size="12" fill="#166534">Busy, high-risk apps</text>
+    <rect x="856" y="88" width="212" height="150" rx="12" fill="#e0e7ff"/>
+    <text x="872" y="118" font-size="15" font-weight="700" fill="#312e81">Flags / A/B / Shadow</text>
+    <text x="872" y="146" font-size="13" fill="#1e1b4b">Flags: ship code off.</text>
+    <text x="872" y="168" font-size="13" fill="#1e1b4b">A/B: which is better?</text>
+    <text x="872" y="190" font-size="13" fill="#1e1b4b">Shadow: users stay on v1.</text>
+    <text x="872" y="218" font-size="12" fill="#312e81">Experiments and rewrites</text>
+  </g>
+  <text x="32" y="272" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Deploy means the new code is running. Release means users can reach it. Flags and canaries separate the two.</text>
+</svg>
