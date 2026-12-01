@@ -2,9 +2,17 @@
 
 This is the Module 1 picture turned into a delivery path. The sample project is a Node.js and React app with MySQL. QA runs on Amazon EKS. Production receives the same image after a gate. It does not get a fresh build.
 
-![Secure end-to-end pipeline: QA first, then promote to production](../images/devops_qa_promote_pipeline.jpg)
+The same diagram is shown in four parts so the labels stay readable. Read them from top to bottom.
 
-The sections below follow that diagram from top to bottom: plan and code, the QA pipeline, the QA environment, the promotion gate, production, and operations.
+![1. Plan and code, then the pull request that starts the QA pipeline](../images/devops_qa_pipeline_1.png)
+
+![2. QA pipeline, from the secret scan through DAST](../images/devops_qa_pipeline_2.png)
+
+![3. QA environment and the promotion gate](../images/devops_qa_pipeline_3.png)
+
+![4. Production pipeline, production environment, and operations](../images/devops_qa_pipeline_4.png)
+
+The notes below follow those four parts: plan and code, the QA pipeline, the QA environment, the promotion gate, production, and operations.
 
 Parts 0 through C are Shift Left. Parts E and F are Shift Right. Inside the QA pipeline, jobs in one group can run in parallel. An arrow means the next job waits.
 
