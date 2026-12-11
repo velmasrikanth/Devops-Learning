@@ -136,5 +136,3 @@ strace -e trace=mkdir,mkdirat mkdir demo   # may need: sudo apt install strace
 | User space | Where applications run, without direct hardware access. |
 | System call | The only door from user space into the kernel. |
 | Kernel space | Controls processes, memory, files, network, and devices. |
-
-**Next:** [Linux Basics](02-linux-basics.md) covers the everyday commands.
