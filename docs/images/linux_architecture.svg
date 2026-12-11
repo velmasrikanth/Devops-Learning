@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="510" viewBox="0 0 1100 510" role="img" aria-label="Layers of a Linux system: user space, system call interface, kernel space, hardware">
+  <rect width="1100" height="510" rx="16" fill="#f4f7fb"/>
+  <text x="32" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">The layers of a Linux system</text>
+  <text x="32" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Each layer only talks to the layer next to it. User space reaches the hardware only through the system call interface.</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="32" y="84" width="1036" height="150" rx="14" fill="#dbeafe"/>
+    <text x="52" y="110" font-size="15" font-weight="700" fill="#1e3a8a">User space</text>
+    <text x="1048" y="110" font-size="12" fill="#1e3a8a" text-anchor="end">User mode (ring 3) · cannot touch hardware</text>
+    <rect x="52" y="124" width="236" height="94" rx="10" fill="#ffffff"/>
+    <text x="68" y="150" font-size="14" font-weight="700" fill="#1e3a8a">Applications</text>
+    <text x="68" y="174" font-size="12" fill="#334155">nginx, docker, python,</text>
+    <text x="68" y="194" font-size="12" fill="#334155">java, mysql, jenkins</text>
+    <rect x="302" y="124" width="236" height="94" rx="10" fill="#ffffff"/>
+    <text x="318" y="150" font-size="14" font-weight="700" fill="#1e3a8a">Shell</text>
+    <text x="318" y="174" font-size="12" fill="#334155">bash, sh, zsh</text>
+    <text x="318" y="194" font-size="12" fill="#334155">Reads input, starts programs</text>
+    <rect x="552" y="124" width="236" height="94" rx="10" fill="#ffffff"/>
+    <text x="568" y="150" font-size="14" font-weight="700" fill="#1e3a8a">Utilities</text>
+    <text x="568" y="174" font-size="12" fill="#334155">ls, cp, mkdir, cat</text>
+    <text x="568" y="194" font-size="12" fill="#334155">Separate files in /usr/bin</text>
+    <rect x="802" y="124" width="246" height="94" rx="10" fill="#ffffff"/>
+    <text x="818" y="150" font-size="14" font-weight="700" fill="#1e3a8a">System libraries</text>
+    <text x="818" y="174" font-size="12" fill="#334155">glibc: printf(), fopen(),</text>
+    <text x="818" y="194" font-size="12" fill="#334155">malloc(), syscall wrappers</text>
+
+    <rect x="32" y="248" width="1036" height="52" rx="12" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="52" y="272" font-size="15" font-weight="700" fill="#92400e">System call interface</text>
+    <text x="52" y="291" font-size="12" fill="#78350f">open() · read() · write() · mkdir() · fork() · execve() · socket() ... about 350 calls. The only way into the kernel.</text>
+
+    <rect x="32" y="314" width="1036" height="122" rx="14" fill="#ccfbf1"/>
+    <text x="52" y="340" font-size="15" font-weight="700" fill="#115e59">Kernel space</text>
+    <text x="1048" y="340" font-size="12" fill="#115e59" text-anchor="end">Kernel mode (ring 0) · full control, checks permissions</text>
+    <rect x="52" y="354" width="190" height="66" rx="10" fill="#ffffff"/>
+    <text x="66" y="380" font-size="13" font-weight="700" fill="#115e59">Process management</text>
+    <text x="66" y="402" font-size="12" fill="#334155">Who gets the CPU</text>
+    <rect x="254" y="354" width="190" height="66" rx="10" fill="#ffffff"/>
+    <text x="268" y="380" font-size="13" font-weight="700" fill="#115e59">Memory management</text>
+    <text x="268" y="402" font-size="12" fill="#334155">Private RAM per process</text>
+    <rect x="456" y="354" width="190" height="66" rx="10" fill="#ffffff"/>
+    <text x="470" y="380" font-size="13" font-weight="700" fill="#115e59">File systems</text>
+    <text x="470" y="402" font-size="12" fill="#334155">ext4, xfs: blocks to files</text>
+    <rect x="658" y="354" width="190" height="66" rx="10" fill="#ffffff"/>
+    <text x="672" y="380" font-size="13" font-weight="700" fill="#115e59">Networking</text>
+    <text x="672" y="402" font-size="12" fill="#334155">TCP/IP, packets</text>
+    <rect x="860" y="354" width="188" height="66" rx="10" fill="#ffffff"/>
+    <text x="874" y="380" font-size="13" font-weight="700" fill="#115e59">Device drivers</text>
+    <text x="874" y="402" font-size="12" fill="#334155">Talk to each device</text>
+
+    <rect x="32" y="450" width="1036" height="44" rx="12" fill="#e2e8f0"/>
+    <text x="52" y="478" font-size="15" font-weight="700" fill="#1e293b">Hardware</text>
+    <text x="160" y="478" font-size="13" fill="#334155">CPU · RAM · disk · network card · keyboard · USB. Understands only electrical signals and low-level instructions.</text>
+  </g>
+</svg>

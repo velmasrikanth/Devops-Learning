@@ -119,9 +119,10 @@ nav:
     - 07. Deployment Strategies: devops/07-deployment-strategies.md
     - 08. AI in DevOps: devops/08-ai-in-devops.md
   - Linux & Shell Scripting:
-    - 01. Linux Basics: linux/01-linux-basics.md
-    - 02. Files and Permissions: linux/02-files-permissions.md
-    - 03. Shell Scripting: linux/03-shell-scripting.md
+    - 01. Introduction and Architecture: linux/01-linux-introduction.md
+    - 02. Linux Basics: linux/02-linux-basics.md
+    - 03. Files and Permissions: linux/03-files-permissions.md
+    - 04. Shell Scripting: linux/04-shell-scripting.md
   - 🐳 Docker Fundamentals:
     - 01. Docker Basics: docker/01-docker-basics.md
     - 02. Docker Installation: docker/02-docker-installation.md

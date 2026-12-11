@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="340" viewBox="0 0 1100 340" role="img" aria-label="Linux distribution families: Debian, Red Hat, Alpine and Arch">
+  <rect width="1100" height="340" rx="16" fill="#f4f7fb"/>
+  <text x="32" y="40" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Distribution families</text>
+  <text x="32" y="64" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#475569">Members of a family share a package format and package manager, so skills move easily between them.</text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <rect x="450" y="82" width="200" height="44" rx="10" fill="#fef3c7" stroke="#d97706" stroke-width="2"/>
+    <text x="550" y="110" font-size="15" font-weight="700" fill="#92400e" text-anchor="middle">Linux kernel</text>
+    <g stroke="#94a3b8" stroke-width="2" fill="none">
+      <path d="M550 126 V148 H154 V168"/>
+      <path d="M550 148 H949 V168"/>
+      <path d="M419 148 V168"/>
+      <path d="M684 148 V168"/>
+    </g>
+
+    <rect x="32" y="168" width="245" height="146" rx="12" fill="#ffedd5"/>
+    <text x="50" y="196" font-size="15" font-weight="700" fill="#9a3412">Debian family</text>
+    <text x="50" y="220" font-size="12" fill="#7c2d12">.deb · apt, dpkg</text>
+    <text x="50" y="244" font-size="12" fill="#7c2d12">Debian, Ubuntu, Mint, Kali</text>
+    <text x="50" y="268" font-size="12" fill="#7c2d12">Most cloud VMs, CI runners,</text>
+    <text x="50" y="288" font-size="12" fill="#7c2d12">tutorials</text>
+
+    <rect x="297" y="168" width="245" height="146" rx="12" fill="#fee2e2"/>
+    <text x="315" y="196" font-size="15" font-weight="700" fill="#991b1b">Red Hat family</text>
+    <text x="315" y="220" font-size="12" fill="#7f1d1d">.rpm · dnf (older: yum), rpm</text>
+    <text x="315" y="244" font-size="12" fill="#7f1d1d">RHEL, Fedora, Rocky, AlmaLinux,</text>
+    <text x="315" y="264" font-size="12" fill="#7f1d1d">Amazon Linux</text>
+    <text x="315" y="288" font-size="12" fill="#7f1d1d">Banks, enterprises, AWS AMI</text>
+
+    <rect x="562" y="168" width="245" height="146" rx="12" fill="#dbeafe"/>
+    <text x="580" y="196" font-size="15" font-weight="700" fill="#1e3a8a">Alpine</text>
+    <text x="580" y="220" font-size="12" fill="#1e3a8a">.apk · apk</text>
+    <text x="580" y="244" font-size="12" fill="#1e3a8a">Alpine</text>
+    <text x="580" y="268" font-size="12" fill="#1e3a8a">Very small Docker images</text>
+    <text x="580" y="288" font-size="12" fill="#1e3a8a">(about 5 MB)</text>
+
+    <rect x="827" y="168" width="241" height="146" rx="12" fill="#e0e7ff"/>
+    <text x="845" y="196" font-size="15" font-weight="700" fill="#312e81">Arch</text>
+    <text x="845" y="220" font-size="12" fill="#1e1b4b">.pkg.tar.zst · pacman</text>
+    <text x="845" y="244" font-size="12" fill="#1e1b4b">Arch, Manjaro</text>
+    <text x="845" y="268" font-size="12" fill="#1e1b4b">Personal desktops,</text>
+    <text x="845" y="288" font-size="12" fill="#1e1b4b">rolling releases</text>
+  </g>
+</svg>

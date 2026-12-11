@@ -2,6 +2,8 @@
 
 Linux is the operating system most servers, containers, and CI runners use. These notes cover the commands and concepts you need before moving on to Docker, Kubernetes, and shell scripts.
 
+*New to Linux? Read [Introduction and Architecture](01-linux-introduction.md) first for the history, distributions, and how the kernel fits in.*
+
 ## Linux Learning Overview
 
 1.  **Understand**: Know the pieces of the system (kernel, shell, distribution).
